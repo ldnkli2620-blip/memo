@@ -2,40 +2,43 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <title>Danh sách Gia sư</title>
+  <title>TUTORBOND - Danh sách Gia sư</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-  <h1>Danh sách Gia sư</h1>
-</header>
-
-<div class="filters">
-  <label>Môn:
+  <nav class="navbar">
+    <div class="logo">TUTORBOND</div>
+    <ul class="nav-links">
+      <li><a href="#">Gia sư</a></li>
+      <li><a href="#">Tính năng</a></li>
+      <li><a href="#">Quy trình</a></li>
+      <li><a href="#">Nộp CV</a></li>
+    </ul>
+  </nav>
+  <header class="hero">
+    <h1>Nền tảng sàng lọc CV gia sư</h1>
+    <p>Upload CV, lọc theo môn / khu vực / mức giá, tìm gia sư phù hợp nhanh chóng</p>
+  </header>
+  <section class="filter-section">
     <select id="filter-subject">
-      <option value="">Tất cả</option>
-      <option value="Toán">Toán</option>
+      <option value="">Môn: Tất cả</option>
       <option value="Hóa học">Hóa học</option>
       <option value="Vật lý">Vật lý</option>
       <option value="Tiếng Anh">Tiếng Anh</option>
+      <option value="Toán học">Toán học</option>
     </select>
-  </label>
-
-  <label>Mức giá:
     <select id="filter-price">
-      <option value="">Tất cả</option>
+      <option value="">Giá: Tất cả</option>
       <option value="<=200">≤ 200k</option>
-      <option value="200-300">200k-300k</option>
+      <option value="200-300">200k–300k</option>
       <option value=">300">> 300k</option>
     </select>
-  </label>
-
-  <button onclick="applyFilters()">Lọc</button>
-</div>
-
-<ul class="tutor-list" id="tutor-list"></ul>
-
-<script src="script.js"></script>
+    <button id="btn-filter">Lọc</button>
+  </section>
+  <ul class="tutor-list" id="tutor-list"></ul>
+  <footer class="footer">
+    © 2025 TUTORBOND. All rights reserved.
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
