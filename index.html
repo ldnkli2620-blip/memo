@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>Danh sách Gia sư</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Danh sách Gia sư</h1>
+</header>
+
+<div class="filters">
+  <label>Môn:
+    <select id="filter-subject">
+      <option value="">Tất cả</option>
+      <option value="Toán">Toán</option>
+      <option value="Hóa học">Hóa học</option>
+      <option value="Vật lý">Vật lý</option>
+      <option value="Tiếng Anh">Tiếng Anh</option>
+    </select>
+  </label>
+
+  <label>Mức giá:
+    <select id="filter-price">
+      <option value="">Tất cả</option>
+      <option value="<=200">≤ 200k</option>
+      <option value="200-300">200k-300k</option>
+      <option value=">300">> 300k</option>
+    </select>
+  </label>
+
+  <button onclick="applyFilters()">Lọc</button>
+</div>
+
+<ul class="tutor-list" id="tutor-list"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
